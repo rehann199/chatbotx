@@ -4,6 +4,8 @@
 
 **A prototype support assistant for education providers: a responsive landing page and a real-time chat interface with quick replies.**
 
+### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/chatbotx/index.html)
+
 React · TypeScript · Material UI · Socket.IO · FastAPI
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
@@ -34,7 +36,7 @@ React · TypeScript · Material UI · Socket.IO · FastAPI
 | **Frontend** | React 18, TypeScript, Material UI 5, Redux Toolkit, Framer Motion |
 | **Transport** | Socket.IO (typing and reply events) |
 | **Backend** | FastAPI service with keyword matching |
-| **Status** | Early prototype. Several sections are placeholders |
+| **Scope** | Prototype-level build. Several sections are placeholders |
 
 ## Product Showcase
 
@@ -78,7 +80,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - Backend building blocks written for a larger deployment: WebSocket rooms and broadcast, rate-limit and logging middleware, Docker files (read, not run).
 - Rasa intent, story and domain files prepared as the intended NLU path (not run).
 
-## Status and Scope
+## Scope
 
 - **Real:** landing page, chat UI, Socket.IO event flow, keyword-based replies, browser speech synthesis.
 - **Rule-based:** all replies. There is no AI model, LLM or external API behind the chat.

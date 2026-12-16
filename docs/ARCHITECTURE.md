@@ -1,6 +1,6 @@
 # Architecture
 
-## Demo build
+## Portfolio build
 
 ```mermaid
 graph LR
@@ -14,7 +14,7 @@ graph LR
     UI -. "REST: health, course list, analytics stub" .-> API
 ```
 
-The demo build has no database, cache or NLU engine in the request path.
+The local build has no database, cache or NLU engine in the request path.
 
 ## Frontend
 
@@ -27,9 +27,9 @@ The demo build has no database, cache or NLU engine in the request path.
 ## Backend
 
 - FastAPI service (`main_simple`) with a health endpoint, a few REST routes and a keyword-matching message handler.
-- The original service exposes a plain WebSocket and REST only. The frontend expects Socket.IO, so a small bridge (about 30 lines) wraps the unmodified app and emits `typing` and `bot_response` events. It was added only to make the demo run.
+- The original service exposes a plain WebSocket and REST only. The frontend expects Socket.IO, so a small bridge (about 30 lines) wraps the unmodified app and emits `typing` and `bot_response` events. It was added only to make the local build run.
 
-## Present in the codebase but not exercised in the demo
+## Present in the codebase but not exercised in this build
 
 - A fuller FastAPI entry point with MongoDB and Redis layers, a WebSocket manager (rooms, broadcast), rate-limit and logging middleware.
 - A Rasa 3 project (NLU data, stories, domain) and `rasa_service.py` integration wrapper.

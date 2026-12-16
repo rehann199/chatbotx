@@ -14,7 +14,7 @@
 
 **Approach.** The runnable path uses the minimal keyword-based backend. The Rasa configuration and wrapper remain in the codebase, documented but not run.
 
-**Result.** The demo starts quickly and its behaviour is deterministic. It is honest to call it rule-based, not AI.
+**Result.** The build starts quickly and its behaviour is deterministic. It is honest to call it rule-based, not AI.
 
 ## 3. Unfinished sections in a navigable UI
 

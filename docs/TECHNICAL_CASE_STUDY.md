@@ -21,7 +21,7 @@ Explore a support assistant for education companies: a polished chat front end, 
 
 - Replies are keyword lookups with a handful of canned answers; there is no language understanding, memory or learning.
 - Five of the seven sections in the navigation are placeholders.
-- The original frontend and backend disagreed on transport (Socket.IO vs plain WebSocket), so the demo uses a bridge.
+- The original frontend and backend disagreed on transport (Socket.IO vs plain WebSocket), so the local build uses a bridge.
 - Voice input, sentiment analysis, multi-language replies, CRM and calendar integrations are not implemented.
 - Original project notes mention technologies (for example Kafka, Elasticsearch, Kubernetes) that are not present in the code.
 - No automated test run was performed for this portfolio build.
@@ -30,4 +30,4 @@ Explore a support assistant for education companies: a polished chat front end, 
 
 - One original source edit: the socket URL in the chat component reads an environment variable with the original value as the fallback.
 - Visual styling refresh (theme/CSS/landing/navbar/footer polish), with originals backed up.
-- A separate demo server file for the Socket.IO bridge. None of this is part of the public repository.
+- A separate server file for the Socket.IO bridge. None of this is part of the public repository.

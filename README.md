@@ -4,7 +4,7 @@
 
 **A prototype support assistant for education providers: a responsive landing page and a real-time chat interface with quick replies.**
 
-### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/chatbotx/index.html)
+### [Live link: try it in the browser](https://fw-global-orpin.vercel.app/demos/chatbotx/index.html)
 
 React · TypeScript · Material UI · Socket.IO · FastAPI
 
@@ -21,7 +21,7 @@ React · TypeScript · Material UI · Socket.IO · FastAPI
     <td><img src="assets/screenshots/chatbotx-chat-conversation.webp" width="480" alt="Chat window with user messages, bot replies and quick-reply chips" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
@@ -32,7 +32,7 @@ React · TypeScript · Material UI · Socket.IO · FastAPI
 | | |
 |---|---|
 | **What it is** | Landing page and chat UI for an education-support assistant |
-| **Chat engine** | Rule-based keyword replies. No LLM and no trained model in the demo |
+| **Chat engine** | Rule-based keyword replies. No LLM and no trained model in this build |
 | **Frontend** | React 18, TypeScript, Material UI 5, Redux Toolkit, Framer Motion |
 | **Transport** | Socket.IO (typing and reply events) |
 | **Backend** | FastAPI service with keyword matching |
@@ -87,7 +87,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - **Placeholders:** Courses, Booking, FAQ, Analytics and Admin are "coming soon" cards.
 - **Not implemented:** voice input, sentiment analysis, multi-language replies, CRM and calendar integration.
 - **Landing copy:** figures such as response time, accuracy, uptime and compliance wording are placeholder marketing text, not measured results.
-- The demo runs locally with no accounts and no stored user data.
+- The local build runs with no accounts and no stored user data.
 
 ## Documentation
 

@@ -16,7 +16,7 @@ No secrets were found in the reviewed code. Any environment-specific configurati
 
 ## Third-party components
 
-Built on open-source libraries (React, Material UI, Redux Toolkit, Framer Motion, Socket.IO, FastAPI and others), each under its own licence. The Inter typeface is loaded from a public font host in the demo build. Names and trademarks belong to their owners.
+Built on open-source libraries (React, Material UI, Redux Toolkit, Framer Motion, Socket.IO, FastAPI and others), each under its own licence. The Inter typeface is loaded from a public font host in the local build. Names and trademarks belong to their owners.
 
 ## Usage
 
